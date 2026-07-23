@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "697904918114",
+    "project_id": "onesurance-3f707",
+    "storage_bucket": "onesurance-3f707.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697904918114:android:158e8162bfe973ea7b6b3b",
+        "android_client_info": {
+          "package_name": "com.onsurance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697904918114-848nsl0nl5nt8emlt17nforfiefhpb1d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeAFdp3-ctvH_ukY-fJwt5SzfkzJCTucE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697904918114-848nsl0nl5nt8emlt17nforfiefhpb1d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

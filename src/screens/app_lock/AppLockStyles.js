@@ -1,0 +1,108 @@
+import {StyleSheet} from 'react-native';
+
+export default styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: 'orange',
+  },
+  headerView: {
+    height: 90,
+    marginTop: 30,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 45,
+  },
+  headerTitle: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    color: '#ffffff',
+    marginBottom: 10,
+  },
+  headerSubtitle: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    color: '#ffffff',
+  },
+  passcodeContainer: {
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  codeContainer: {
+    width: '45%',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  passcodeText: {
+    // fontFamily: 'SFProDisplay-Regular',
+    fontSize: 22,
+    color: '#ffffff',
+    letterSpacing: 0.34,
+    lineHeight: 25,
+  },
+  code: {
+    width: 13,
+    height: 13,
+    borderRadius: 13,
+    borderWidth: 1,
+    borderColor: '#ffffff',
+  },
+  codeEntered: {
+    width: 13,
+    height: 13,
+    borderRadius: 13,
+    borderWidth: 1,
+    borderColor: '#ffffff',
+    backgroundColor: '#ffffff',
+  },
+  header: {
+    flexDirection: 'row',
+    height: 30,
+    justifyContent: 'flex-end',
+  },
+  helpIcon: {
+    backgroundColor: 'white',
+    width: 25,
+    alignItems: 'center',
+    justifyContent: 'flex-end',
+  },
+  helpButton: {
+    backgroundColor: 'white',
+    width: 30,
+    height: 30,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 15,
+    marginRight: 10,
+  },
+  number: {
+    width: 75,
+    height: 75,
+    borderRadius: 75,
+    margin: 16,
+    backgroundColor: 'rgba(255, 255, 255, 0.15)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  numberContainer: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    width: '90%',
+    height: 420,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  numberText: {
+    fontSize: 36,
+    color: '#ffffff',
+    letterSpacing: 0,
+    textAlign: 'center',
+  },
+  grayOutBackButton: {
+    fontSize: 36,
+    color: 'gray',
+    letterSpacing: 0,
+    textAlign: 'center',
+  },
+});

@@ -1,0 +1,155 @@
+import {StyleSheet} from 'react-native';
+import {getPlatformBasedColor, GLOBAL_FONT_FAMILY} from '../../helpers/utils';
+
+export default styles = StyleSheet.create({
+  // ips - Insurance Provider Select
+  ips: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    width: '100%',
+    height: 56,
+    backgroundColor: '#ffffff',
+    borderWidth: 1,
+    borderColor: '#cccccc',
+    borderRadius: 6,
+    padding: 15,
+  },
+  ipsSelected: {
+    width: '100%',
+    minHeight: 56,
+    backgroundColor: '#ffffff',
+    borderWidth: 1,
+    borderColor: '#cccccc',
+    borderRadius: 6,
+    paddingTop: 5,
+    paddingHorizontal: 15,
+    paddingBottom: 15,
+  },
+  ipsLabel: {
+    flex: 1,
+    fontFamily: GLOBAL_FONT_FAMILY.Regular,
+    fontSize: 14,
+    lineHeight: 24,
+    color: '#666666',
+  },
+  ipsSelectedLabel: {
+    fontFamily: GLOBAL_FONT_FAMILY.Regular,
+    fontSize: 12,
+    lineHeight: 24,
+    color: 'rgb(153, 153, 153)',
+  },
+  ipsSelectedContentView: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 10,
+  },
+  ipsSelectedContentImage: {
+    width: 50,
+    height: 30,
+    marginRight: 15,
+  },
+  ipsSelectedContentText: {
+    flex: 1,
+    fontFamily: GLOBAL_FONT_FAMILY.Medium,
+    fontSize: 15,
+    lineHeight: 24,
+    color: '#333333',
+  },
+  ipsModal: {
+    flex: 1,
+    backgroundColor: '#ffffff',
+    borderRadius: 8,
+    overflow: 'hidden',
+  },
+  ipsModalHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    height: 50,
+    backgroundColor: getPlatformBasedColor(),
+    padding: 9,
+  },
+  ipsModalHeaderHidden: {
+    position: 'absolute',
+    top: -1000,
+  },
+  ipsModalHeaderText: {
+    flex: 1,
+    fontFamily: GLOBAL_FONT_FAMILY.Medium,
+    fontSize: 17,
+    lineHeight: 24,
+    color: '#ffffff',
+    marginLeft: 9,
+  },
+  ipsModalHeaderBackButton: {
+    width: 40,
+    height: '100%',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 5,
+  },
+  ipsModalHeaderSearchWrapper: {
+    flex: 1,
+    height: 34,
+    justifyContent: 'center',
+    backgroundColor: 'rgba(0,0,0,0.16)',
+    borderRadius: 4,
+    position: 'relative',
+  },
+  ipsModalHeaderSearchInput: {
+    flex: 1,
+    paddingLeft: 10,
+    paddingRight: 35,
+    color: 'rgb(255, 255, 255)',
+  },
+  ipsModalHeaderSearchInputIcon: {
+    position: 'absolute',
+    right: 10,
+    top: 6,
+    zIndex: 5,
+  },
+  ipsModalContent: {
+    flex: 1,
+    flexDirection: 'row',
+  },
+  ipsModalContentLeft: {
+    flexGrow: 1,
+  },
+  ipsModalContentRight: {
+    width: 30,
+  },
+  ipsModalContentSection: {
+    backgroundColor: '#dadada',
+    paddingHorizontal: 16,
+    paddingVertical: 5,
+  },
+  ipsModalContentSectionText: {
+    fontFamily: GLOBAL_FONT_FAMILY.Medium,
+    fontSize: 18,
+    lineHeight: 24,
+    color: '#333333',
+  },
+  ipsModalContentSectionItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingRight: 16,
+    paddingVertical: 13,
+    borderBottomWidth: 0.5,
+    borderBottomColor: '#cccccc',
+  },
+  ipsModalContentSectionItemSection: {
+    width: 65,
+  },
+  ipsModalContentSectionItemIcon: {
+    width: 50,
+    height: 30,
+    marginLeft: 10,
+    marginRight: 11,
+  },
+  ipsModalContentSectionItemText: {
+    flex: 1,
+    fontFamily: GLOBAL_FONT_FAMILY.Regular,
+    fontSize: 14,
+    lineHeight: 24,
+    color: '#333333',
+  },
+});
